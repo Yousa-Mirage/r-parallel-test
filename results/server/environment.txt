@@ -1,0 +1,99 @@
+host: sn10
+os: Linux 5.14.0-570.152.1.el9_6.x86_64
+cpu: Intel(R) Xeon(R) Platinum 8452Y
+logical_cores: 144
+physical_cores: 144
+available_cores: 36
+memory_gb: 502.6
+r_version: R version 4.6.2 (2026-10-29)
+run_id: full-sn10-20261218-115357
+invocation: 20261218-115357
+profile: full
+main_workers: 8
+sweep: 1,2,4,8,16,32
+cooldown: 5
+compile: TRUE
+seed: 1
+configurations: 275
+availableCores (all methods): system=144, /proc/self/status=72, cgroups2.cpuset.cpus.effective=72, nproc=72, Slurm=36
+JIT level: 3
+
+External software:
+  zlib: 1.2.11
+  bzlib: 1.0.8, 13-Jul-2019
+  xz: 5.2.5
+  libdeflate: 
+  zstd: 
+  PCRE: 10.40 2022-04-14
+  ICU: 67.1
+  TRE: TRE 0.8.0 R_fixes (BSD)
+  iconv: glibc 2.34
+  readline: 8.1
+  BLAS: ~/.local/share/rig/r/4.6.2/lib/R/lib/libRblas.so
+  LAPACK: 3.12.0 (~/.local/share/rig/r/4.6.2/lib/R/lib/libRblas.so)
+
+Environment variables:
+  MKL_NUM_THREADS=1
+  OMP_NUM_THREADS=1
+  OPENBLAS_NUM_THREADS=1
+  R_LIBS=
+  R_LIBS_SITE=/nonexistent/rvenv-no-site
+  R_LIBS_USER=~/r-parallel-test/.rvenv/lib
+  RIG_MODE=user
+  RIG_SYSTEM_CERT_FILE=/etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem
+  SLURM_CPUS_ON_NODE=36
+  SLURM_CPUS_PER_TASK=36
+  SLURM_HINT=nomultithread
+  SLURM_JOB_CPUS_PER_NODE=36
+  SLURM_JOB_NUM_NODES=1
+  SLURM_JOB_PARTITION=cpu
+  SLURM_MEM_PER_NODE=65536
+  SLURM_NNODES=1
+  SLURM_NPROCS=1
+  SLURM_NTASKS=1
+  SLURM_TASKS_PER_NODE=1
+  VECLIB_MAXIMUM_THREADS=1
+
+R version 4.6.2 (2026-10-29)
+Platform: x86_64-pc-linux-gnu
+Running under: Red Hat Enterprise Linux 9.6 (Plow)
+
+Matrix products: default
+BLAS/LAPACK: ~/.local/share/rig/r/4.6.2/lib/R/lib/libRblas.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] rvenv_0.1.0
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2    parallelly_1.50.0 tools_4.6.2       parallel_4.6.2   
+[5] ps_1.9.3         
+
+Package versions:
+  future 1.83.0
+  future.apply 1.21.0
+  furrr 0.4.0
+  future.mirai 1.1.0
+  future.callr 1.0.2
+  mirai 2.7.4
+  nanonext 1.10.4
+  purrr 1.3.0
+  carrier 0.4.0
+  mori 0.3.0
+  mizu 0.1.1
+  parallelly 1.50.0
+  callr 3.8.0
+  ps 1.9.3

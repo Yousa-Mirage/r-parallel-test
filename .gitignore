@@ -1,0 +1,23 @@
+# rig rvenv start
+# rig: commit rproj.lock: yes
+# Everything in .rvenv is machine-specific output of `rig proj sync`; it can
+# be deleted and rebuilt at any time.
+/.rvenv/
+# Project environment variables that must not be committed, e.g. secrets.
+/.Renviron.rig
+# rig rvenv end
+
+# Rendered output
+*.html
+*_files/
+.quarto/
+
+# Slurm job logs (bench.sbatch)
+bench-*.log
+
+# Editor and OS files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+/bench.sbatch

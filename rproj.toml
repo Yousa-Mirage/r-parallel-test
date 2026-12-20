@@ -1,0 +1,27 @@
+[project]
+name = "r-parallel-test"
+version = "0.1.0"
+type = "project"
+
+[dependencies]
+R = ">= 4.6"
+future = "*"
+"future.apply" = "*"
+furrr = "*"
+"future.mirai" = "*"
+"future.callr" = "*"
+mirai = "*"
+purrr = "*"
+carrier = "*"
+mori = "*"
+mizu = "*"
+parallelly = "*"
+ps = "*"
+callr = "*"
+
+[dependency-groups.dev]
+ggplot2 = "*"
+dplyr = "*"
+tidyr = "*"
+knitr = "*"
+rmarkdown = "*"

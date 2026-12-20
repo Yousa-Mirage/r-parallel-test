@@ -1,0 +1,790 @@
+==== tiny_sequential_w1_n1000_sNA_default_plain [ok] 2026-12-18 11:53:57
+tiny       sequential           w=1   n=1000    default    plain median=0.000s setup=0.00s ok
+==== tiny_sequential_w1_n10000_sNA_default_plain [ok] 2026-12-18 11:54:04
+tiny       sequential           w=1   n=10000   default    plain median=0.004s setup=0.00s ok
+==== tiny_sequential_w1_n1e+05_sNA_default_plain [incomplete] 2026-12-18 11:54:11
+tiny       sequential           w=1   n=100000  default    plain median=0.041s setup=0.00s ok
+==== sleep_sequential_w1_n400_sNA_default_plain [ok] 2026-12-18 11:54:19
+sleep      sequential           w=1   n=400     default    plain median=4.035s setup=0.00s ok
+==== heavy_sequential_w1_n128_sNA_default_plain [ok] 2026-12-18 11:54:46
+heavy      sequential           w=1   n=128     default    plain median=121.471s setup=0.00s ok
+==== unbalanced_sequential_w1_n256_sNA_default_plain [ok] 2026-12-18 12:00:59
+unbalanced sequential           w=1   n=256     default    plain median=130.556s setup=0.00s ok
+==== data_sequential_w1_n16_s100_default_plain [ok] 2026-12-18 12:07:36
+data       sequential           w=1   n=16      default    plain median=0.029s setup=0.00s ok
+==== data_sequential_w1_n16_s1000_default_plain [ok] 2026-12-18 12:07:43
+data       sequential           w=1   n=16      default    plain median=0.292s setup=0.00s ok
+==== result_sequential_w1_n100_s1_default_plain [ok] 2026-12-18 12:07:56
+result     sequential           w=1   n=100     default    plain median=0.044s setup=0.00s ok
+==== unbalanced_psock_mirai_w32_n256_sNA_default_plain [ok] 2026-12-18 12:08:03
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+mirai: initial sync with daemon(s) [40 secs elapsed]
+mirai: initial sync with daemon(s) [50 secs elapsed]
+mirai: initial sync with daemon(s) [60 secs elapsed]
+unbalanced psock_mirai          w=32  n=256     default    plain median=20.438s setup=92.79s ok
+==== heavy_mirai_map_w8_n128_sNA_default_plain [ok] 2026-12-18 12:10:45
+heavy      mirai_map            w=8   n=128     default    plain median=15.206s setup=0.66s ok
+==== unbalanced_furrr_multisession_w2_n256_sNA_default_plain [ok] 2026-12-18 12:11:39
+unbalanced furrr_multisession   w=2   n=256     default    plain median=110.590s setup=2.27s ok
+==== heavy_psock_w2_n128_sNA_default_plain [ok] 2026-12-18 12:17:20
+heavy      psock                w=2   n=128     default    plain median=60.978s setup=0.36s ok
+==== heavy_mclapply_w2_n128_sNA_default_plain [ok] 2026-12-18 12:20:31
+heavy      mclapply             w=2   n=128     default    plain median=60.963s setup=0.03s ok
+==== unbalanced_mizu_map_w8_n256_sNA_default_plain [ok] 2026-12-18 12:23:42
+unbalanced mizu_map             w=8   n=256     default    plain median=18.195s setup=0.42s ok
+==== tiny_mirai_map_w8_n10000_sNA_default_plain [ok] 2026-12-18 12:24:44
+tiny       mirai_map            w=8   n=10000   default    plain median=1.054s setup=15.94s ok
+==== heavy_future_multicore_w8_n128_sNA_default_plain [ok] 2026-12-18 12:25:13
+heavy      future_multicore     w=8   n=128     default    plain median=15.311s setup=0.47s ok
+==== data_psock_w8_n16_s100_default_plain [ok] 2026-12-18 12:26:07
+data       psock                w=8   n=16      default    plain median=1.072s setup=10.69s ok
+==== unbalanced_psock_mirai_w8_n256_sNA_default_plain [ok] 2026-12-18 12:26:30
+mirai: initial sync with daemon(s) [10 secs elapsed]
+unbalanced psock_mirai          w=8   n=256     default    plain median=51.902s setup=16.52s ok
+==== tiny_future_mirai_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 12:29:30
+tiny       future_mirai         w=8   n=10000   per_worker plain median=0.053s setup=37.38s ok
+==== heavy_future_multicore_w16_n128_sNA_default_plain [ok] 2026-12-18 12:30:15
+heavy      future_multicore     w=16  n=128     default    plain median=7.794s setup=0.57s ok
+==== heavy_mirai_map_w1_n128_sNA_default_plain [ok] 2026-12-18 12:30:46
+heavy      mirai_map            w=1   n=128     default    plain median=121.614s setup=0.70s ok
+==== heavy_psock_w32_n128_sNA_default_plain [ok] 2026-12-18 12:37:00
+heavy      psock                w=32  n=128     default    plain median=4.357s setup=36.88s ok
+==== unbalanced_future_multisession_w16_n256_sNA_default_plain [ok] 2026-12-18 12:38:29
+unbalanced future_multisession  w=16  n=256     default    plain median=33.051s setup=114.71s ok
+==== unbalanced_purrr_in_parallel_w8_n256_sNA_default_plain [ok] 2026-12-18 12:42:15
+unbalanced purrr_in_parallel    w=8   n=256     default    plain median=18.360s setup=6.16s ok
+==== tiny_future_mirai_w8_n10000_sNA_default_plain [ok] 2026-12-18 12:43:24
+tiny       future_mirai         w=8   n=10000   default    plain median=0.044s setup=11.94s ok
+==== heavy_psock_w1_n128_sNA_default_plain [ok] 2026-12-18 12:43:44
+heavy      psock                w=1   n=128     default    plain median=121.270s setup=0.38s ok
+==== unbalanced_psock_mirai_w2_n256_sNA_default_plain [ok] 2026-12-18 12:49:55
+unbalanced psock_mirai          w=2   n=256     default    plain median=110.559s setup=0.69s ok
+==== sleep_future_multisession_w8_n400_sNA_default_plain [ok] 2026-12-18 12:55:35
+sleep      future_multisession  w=8   n=400     default    plain median=0.589s setup=48.77s ok
+==== sleep_mirai_map_w8_n400_sNA_default_plain [ok] 2026-12-18 12:56:34
+sleep      mirai_map            w=8   n=400     default    plain median=0.565s setup=16.31s ok
+==== tiny_purrr_in_parallel_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 12:57:00
+tiny       purrr_in_parallel    w=8   n=10000   per_worker plain median=0.004s setup=21.96s ok
+==== unbalanced_psock_mirai_w16_n256_sNA_default_plain [ok] 2026-12-18 12:57:29
+mirai: initial sync with daemon(s) [10 secs elapsed]
+unbalanced psock_mirai          w=16  n=256     default    plain median=32.888s setup=31.40s ok
+==== heavy_future_mirai_w8_n128_sNA_default_plain [ok] 2026-12-18 12:59:47
+heavy      future_mirai         w=8   n=128     default    plain median=15.293s setup=6.57s ok
+==== heavy_mizu_map_w16_n128_sNA_default_plain [ok] 2026-12-18 13:00:47
+heavy      mizu_map             w=16  n=128     default    plain median=7.646s setup=25.97s ok
+==== unbalanced_psock_w1_n256_sNA_default_plain [ok] 2026-12-18 13:01:44
+unbalanced psock                w=1   n=256     default    plain median=130.583s setup=0.38s ok
+==== tiny_purrr_in_parallel_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 13:08:29
+tiny       purrr_in_parallel    w=8   n=1000    per_worker plain median=0.003s setup=6.36s ok
+==== tiny_mizu_map_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 13:08:42
+tiny       mizu_map             w=8   n=10000   per_worker plain median=0.002s setup=10.71s ok
+==== heavy_furrr_multisession_w2_n128_sNA_default_plain [ok] 2026-12-18 13:09:00
+heavy      furrr_multisession   w=2   n=128     default    plain median=60.962s setup=2.39s ok
+==== heavy_psock_w8_n128_sNA_default_plain [ok] 2026-12-18 13:12:13
+heavy      psock                w=8   n=128     default    plain median=15.255s setup=31.30s ok
+==== data_furrr_multisession_w8_n16_s1000_default_mori [ok] 2026-12-18 13:13:54
+data       furrr_multisession   w=8   n=16      default    mori  median=0.132s setup=23.05s ok
+==== data_psock_w8_n16_s1000_default_mori [ok] 2026-12-18 13:14:29
+data       psock                w=8   n=16      default    mori  median=0.038s setup=36.36s ok
+==== tiny_mirai_map_nodisp_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 13:15:27
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+tiny       mirai_map_nodisp     w=8   n=10000   per_worker plain median=0.003s setup=31.22s ok
+==== data_purrr_in_parallel_w8_n16_s1000_default_plain [ok] 2026-12-18 13:16:06
+data       purrr_in_parallel    w=8   n=16      default    plain median=9.671s setup=6.04s ok
+==== tiny_psock_w8_n10000_sNA_default_plain [ok] 2026-12-18 13:16:58
+tiny       psock                w=8   n=10000   default    plain median=0.084s setup=26.10s ok
+==== heavy_future_callr_w32_n128_sNA_default_plain [ok] 2026-12-18 13:17:47
+heavy      future_callr         w=32  n=128     default    plain median=11.783s setup=54.12s ok
+==== unbalanced_mirai_map_nodisp_w1_n256_sNA_default_plain [ok] 2026-12-18 13:19:40
+unbalanced mirai_map_nodisp     w=1   n=256     default    plain median=130.188s setup=0.70s ok
+==== heavy_furrr_multisession_w4_n128_sNA_default_plain [ok] 2026-12-18 13:26:19
+heavy      furrr_multisession   w=4   n=128     default    plain median=30.538s setup=33.49s ok
+==== tiny_mirai_map_nodisp_w8_n10000_sNA_default_plain [ok] 2026-12-18 13:28:32
+tiny       mirai_map_nodisp     w=8   n=10000   default    plain median=0.660s setup=21.24s ok
+==== unbalanced_future_multicore_w32_n256_sNA_default_plain [ok] 2026-12-18 13:29:04
+unbalanced future_multicore     w=32  n=256     default    plain median=20.555s setup=0.70s ok
+==== data_future_mirai_w8_n16_s1000_default_mori [ok] 2026-12-18 13:30:14
+data       future_mirai         w=8   n=16      default    mori  median=0.094s setup=52.74s ok
+==== heavy_mirai_map_nodisp_w4_n128_sNA_default_plain [ok] 2026-12-18 13:31:39
+heavy      mirai_map_nodisp     w=4   n=128     default    plain median=34.902s setup=0.65s ok
+==== tiny_mclapply_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 13:33:30
+tiny       mclapply             w=8   n=10000   per_worker plain median=0.009s setup=0.01s ok
+==== unbalanced_psock_w16_n256_sNA_default_plain [ok] 2026-12-18 13:33:38
+unbalanced psock                w=16  n=256     default    plain median=32.904s setup=41.52s ok
+==== tiny_furrr_multisession_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 13:36:20
+tiny       furrr_multisession   w=8   n=1000    per_worker plain median=0.085s setup=39.04s ok
+==== heavy_mirai_map_w16_n128_sNA_default_plain [ok] 2026-12-18 13:37:07
+heavy      mirai_map            w=16  n=128     default    plain median=7.634s setup=11.47s ok
+==== tiny_mclapply_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 13:37:49
+tiny       mclapply             w=8   n=100000  default    plain median=0.110s setup=0.03s ok
+==== heavy_mizu_map_w4_n128_sNA_default_plain [ok] 2026-12-18 13:38:02
+heavy      mizu_map             w=4   n=128     default    plain median=30.427s setup=5.70s ok
+==== tiny_mizu_map_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 13:39:47
+tiny       mizu_map             w=8   n=1000    per_worker plain median=0.001s setup=5.50s ok
+==== unbalanced_purrr_in_parallel_w4_n256_sNA_default_plain [ok] 2026-12-18 13:40:05
+unbalanced purrr_in_parallel    w=4   n=256     default    plain median=34.194s setup=0.90s ok
+==== unbalanced_mirai_map_w2_n256_sNA_default_plain [ok] 2026-12-18 13:41:56
+unbalanced mirai_map            w=2   n=256     default    plain median=66.209s setup=0.67s ok
+==== heavy_future_callr_w2_n128_sNA_default_plain [ok] 2026-12-18 13:45:22
+heavy      future_callr         w=2   n=128     default    plain median=61.928s setup=1.10s ok
+==== heavy_future_multicore_w4_n128_sNA_default_plain [ok] 2026-12-18 13:48:48
+heavy      future_multicore     w=4   n=128     default    plain median=30.544s setup=0.49s ok
+==== data_mclapply_w8_n16_s1000_default_plain [ok] 2026-12-18 13:50:28
+data       mclapply             w=8   n=16      default    plain median=0.058s setup=0.05s ok
+==== result_future_mirai_w8_n100_s1_default_plain [ok] 2026-12-18 13:50:40
+result     future_mirai         w=8   n=100     default    plain median=0.201s setup=37.31s ok
+==== unbalanced_mizu_map_w16_n256_sNA_default_plain [ok] 2026-12-18 13:51:57
+unbalanced mizu_map             w=16  n=256     default    plain median=10.539s setup=5.84s ok
+==== heavy_future_multicore_w2_n128_sNA_default_plain [ok] 2026-12-18 13:52:42
+heavy      future_multicore     w=2   n=128     default    plain median=60.861s setup=0.45s ok
+==== sleep_mirai_map_nodisp_w8_n400_sNA_default_plain [ok] 2026-12-18 13:55:54
+mirai: initial sync with daemon(s) [10 secs elapsed]
+sleep      mirai_map_nodisp     w=8   n=400     default    plain median=0.550s setup=21.46s ok
+==== tiny_furrr_multisession_w8_n1000_sNA_default_plain [ok] 2026-12-18 13:56:25
+tiny       furrr_multisession   w=8   n=1000    default    plain median=0.083s setup=28.95s ok
+==== data_mizu_map_w8_n16_s100_default_plain [ok] 2026-12-18 13:57:02
+data       mizu_map             w=8   n=16      default    plain median=0.084s setup=0.38s ok
+==== unbalanced_future_multicore_w4_n256_sNA_default_plain [ok] 2026-12-18 13:57:10
+unbalanced future_multicore     w=4   n=256     default    plain median=78.389s setup=0.40s ok
+==== data_purrr_in_parallel_w8_n16_s1000_default_mori [ok] 2026-12-18 14:01:13
+data       purrr_in_parallel    w=8   n=16      default    mori  median=0.054s setup=16.48s ok
+==== tiny_mclapply_w8_n10000_sNA_default_plain [ok] 2026-12-18 14:01:42
+tiny       mclapply             w=8   n=10000   default    plain median=0.020s setup=0.03s ok
+==== heavy_future_mirai_w4_n128_sNA_default_plain [ok] 2026-12-18 14:01:54
+heavy      future_mirai         w=4   n=128     default    plain median=30.526s setup=6.61s ok
+==== data_mirai_map_w8_n16_s1000_default_mori [ok] 2026-12-18 14:03:40
+data       mirai_map            w=8   n=16      default    mori  median=0.045s setup=5.76s ok
+==== unbalanced_mizu_map_w1_n256_sNA_default_plain [ok] 2026-12-18 14:04:14
+unbalanced mizu_map             w=1   n=256     default    plain median=129.584s setup=0.45s ok
+==== tiny_future_multisession_w8_n10000_sNA_default_plain [ok] 2026-12-18 14:10:50
+tiny       future_multisession  w=8   n=10000   default    plain median=0.092s setup=68.46s ok
+==== heavy_purrr_in_parallel_w8_n128_sNA_default_plain [ok] 2026-12-18 14:12:07
+heavy      purrr_in_parallel    w=8   n=128     default    plain median=15.225s setup=26.71s ok
+==== unbalanced_mclapply_w1_n256_sNA_default_plain [ok] 2026-12-18 14:13:28
+unbalanced mclapply             w=1   n=256     default    plain median=130.114s setup=0.03s ok
+==== data_future_multisession_w8_n16_s1000_default_plain [ok] 2026-12-18 14:20:21
+data       future_multisession  w=8   n=16      default    plain median=5.896s setup=68.54s ok
+==== heavy_future_mirai_w1_n128_sNA_default_plain [ok] 2026-12-18 14:22:06
+heavy      future_mirai         w=1   n=128     default    plain median=121.280s setup=0.63s ok
+==== tiny_psock_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 14:28:24
+tiny       psock                w=8   n=100000  per_worker plain median=0.055s setup=10.90s ok
+==== data_mirai_map_nodisp_w8_n16_s1000_default_plain [ok] 2026-12-18 14:28:54
+data       mirai_map_nodisp     w=8   n=16      default    plain median=9.008s setup=21.13s ok
+==== data_psock_mirai_w8_n16_s100_default_mori [ok] 2026-12-18 14:29:58
+data       psock_mirai          w=8   n=16      default    mori  median=0.006s setup=11.10s ok
+==== heavy_mizu_map_w32_n128_sNA_default_plain [ok] 2026-12-18 14:30:17
+heavy      mizu_map             w=32  n=128     default    plain median=4.353s setup=17.61s ok
+==== tiny_future_multicore_w8_n10000_sNA_default_plain [ok] 2026-12-18 14:30:56
+tiny       future_multicore     w=8   n=10000   default    plain median=0.087s setup=0.50s ok
+==== heavy_future_multicore_w1_n128_sNA_default_plain [ok] 2026-12-18 14:31:04
+heavy      future_multicore     w=1   n=128     default    plain median=121.564s setup=0.38s ok
+==== heavy_mizu_map_w2_n128_sNA_default_plain [ok] 2026-12-18 14:37:16
+heavy      mizu_map             w=2   n=128     default    plain median=60.857s setup=0.38s ok
+==== sleep_furrr_multisession_w8_n400_sNA_default_plain [ok] 2026-12-18 14:40:27
+sleep      furrr_multisession   w=8   n=400     default    plain median=0.592s setup=18.26s ok
+==== data_psock_w8_n16_s1000_default_plain [ok] 2026-12-18 14:40:56
+data       psock                w=8   n=16      default    plain median=12.133s setup=15.66s ok
+==== heavy_mclapply_w32_n128_sNA_default_plain [ok] 2026-12-18 14:42:26
+heavy      mclapply             w=32  n=128     default    plain median=4.382s setup=0.06s ok
+==== heavy_future_callr_w16_n128_sNA_default_plain [ok] 2026-12-18 14:42:47
+heavy      future_callr         w=16  n=128     default    plain median=9.092s setup=7.13s ok
+==== heavy_psock_mirai_w1_n128_sNA_default_plain [ok] 2026-12-18 14:43:36
+heavy      psock_mirai          w=1   n=128     default    plain median=121.758s setup=0.74s ok
+==== unbalanced_mirai_map_w8_n256_sNA_default_plain [ok] 2026-12-18 14:49:50
+unbalanced mirai_map            w=8   n=256     default    plain median=18.300s setup=26.62s ok
+==== heavy_future_multicore_w32_n128_sNA_default_plain [ok] 2026-12-18 14:51:19
+heavy      future_multicore     w=32  n=128     default    plain median=4.590s setup=0.59s ok
+==== tiny_purrr_in_parallel_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 14:51:47
+tiny       purrr_in_parallel    w=8   n=100000  per_worker plain median=0.017s setup=6.39s ok
+==== unbalanced_mirai_map_nodisp_w8_n256_sNA_default_plain [ok] 2026-12-18 14:52:01
+unbalanced mirai_map_nodisp     w=8   n=256     default    plain median=18.258s setup=10.83s ok
+==== tiny_mirai_map_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 14:53:13
+tiny       mirai_map            w=8   n=100000  per_worker plain median=0.013s setup=15.99s ok
+==== tiny_future_multisession_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 14:53:37
+tiny       future_multisession  w=8   n=100000  default    plain median=0.198s setup=6.85s ok
+==== result_mclapply_w8_n100_s1_default_plain [ok] 2026-12-18 14:53:52
+result     mclapply             w=8   n=100     default    plain median=0.238s setup=0.03s ok
+==== heavy_purrr_in_parallel_w1_n128_sNA_default_plain [ok] 2026-12-18 14:54:01
+heavy      purrr_in_parallel    w=1   n=128     default    plain median=121.558s setup=1.01s ok
+==== result_purrr_in_parallel_w8_n100_s1_default_plain [ok] 2026-12-18 15:00:16
+result     purrr_in_parallel    w=8   n=100     default    plain median=0.044s setup=11.47s ok
+==== tiny_mizu_map_w8_n10000_sNA_default_plain [ok] 2026-12-18 15:00:36
+tiny       mizu_map             w=8   n=10000   default    plain median=0.002s setup=20.95s ok
+==== tiny_psock_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 15:01:04
+tiny       psock                w=8   n=10000   per_worker plain median=0.084s setup=15.65s ok
+==== heavy_purrr_in_parallel_w32_n128_sNA_default_plain [ok] 2026-12-18 15:01:47
+heavy      purrr_in_parallel    w=32  n=128     default    plain median=4.731s setup=57.19s ok
+==== unbalanced_mirai_map_nodisp_w4_n256_sNA_default_plain [ok] 2026-12-18 15:03:06
+unbalanced mirai_map_nodisp     w=4   n=256     default    plain median=33.692s setup=0.66s ok
+==== unbalanced_mclapply_w4_n256_sNA_default_plain [ok] 2026-12-18 15:04:55
+unbalanced mclapply             w=4   n=256     default    plain median=34.200s setup=0.04s ok
+==== unbalanced_future_mirai_w8_n256_sNA_default_plain [ok] 2026-12-18 15:06:45
+unbalanced future_mirai         w=8   n=256     default    plain median=51.931s setup=6.53s ok
+==== data_mirai_map_w8_n16_s100_default_plain [ok] 2026-12-18 15:09:34
+data       mirai_map            w=8   n=16      default    plain median=1.020s setup=21.43s ok
+==== data_future_mirai_w8_n16_s100_default_plain [ok] 2026-12-18 15:10:07
+data       future_mirai         w=8   n=16      default    plain median=0.642s setup=72.87s ok
+==== data_mirai_map_nodisp_w8_n16_s1000_default_mori [ok] 2026-12-18 15:11:30
+data       mirai_map_nodisp     w=8   n=16      default    mori  median=0.046s setup=21.05s ok
+==== unbalanced_furrr_multisession_w1_n256_sNA_default_plain [ok] 2026-12-18 15:12:03
+unbalanced furrr_multisession   w=1   n=256     default    plain median=130.136s setup=0.76s ok
+==== unbalanced_future_mirai_w16_n256_sNA_default_plain [ok] 2026-12-18 15:18:42
+unbalanced future_mirai         w=16  n=256     default    plain median=32.959s setup=47.77s ok
+==== data_mirai_map_w8_n16_s1000_default_plain [ok] 2026-12-18 15:21:16
+data       mirai_map            w=8   n=16      default    plain median=9.312s setup=0.68s ok
+==== unbalanced_future_multicore_w1_n256_sNA_default_plain [ok] 2026-12-18 15:22:01
+unbalanced future_multicore     w=1   n=256     default    plain median=129.968s setup=0.43s ok
+==== tiny_mclapply_w8_n1000_sNA_default_plain [ok] 2026-12-18 15:28:39
+tiny       mclapply             w=8   n=1000    default    plain median=0.010s setup=0.04s ok
+==== unbalanced_future_multisession_w8_n256_sNA_default_plain [ok] 2026-12-18 15:28:46
+unbalanced future_multisession  w=8   n=256     default    plain median=52.098s setup=53.29s ok
+==== heavy_mclapply_w1_n128_sNA_default_plain [ok] 2026-12-18 15:32:23
+heavy      mclapply             w=1   n=128     default    plain median=121.252s setup=0.02s ok
+==== data_mirai_map_nodisp_w8_n16_s100_default_plain [ok] 2026-12-18 15:38:35
+data       mirai_map_nodisp     w=8   n=16      default    plain median=0.584s setup=5.77s ok
+==== unbalanced_mizu_map_w4_n256_sNA_default_plain [ok] 2026-12-18 15:38:51
+unbalanced mizu_map             w=4   n=256     default    plain median=33.854s setup=0.39s ok
+==== tiny_psock_mirai_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 15:40:40
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+tiny       psock_mirai          w=8   n=10000   per_worker plain median=0.003s setup=41.94s ok
+==== heavy_future_callr_w4_n128_sNA_default_plain [ok] 2026-12-18 15:41:29
+heavy      future_callr         w=4   n=128     default    plain median=31.272s setup=1.16s ok
+==== result_future_multicore_w8_n100_s1_default_plain [ok] 2026-12-18 15:43:19
+result     future_multicore     w=8   n=100     default    plain median=0.218s setup=5.93s ok
+==== tiny_mirai_map_nodisp_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 15:43:34
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+tiny       mirai_map_nodisp     w=8   n=100000  default    plain median=8.510s setup=42.19s ok
+==== heavy_future_mirai_w32_n128_sNA_default_plain [ok] 2026-12-18 15:45:10
+heavy      future_mirai         w=32  n=128     default    plain median=4.482s setup=150.73s ok
+==== heavy_psock_w4_n128_sNA_default_plain [ok] 2026-12-18 15:48:03
+heavy      psock                w=4   n=128     default    plain median=30.486s setup=11.02s ok
+==== sleep_future_multicore_w8_n400_sNA_default_plain [ok] 2026-12-18 15:49:53
+sleep      future_multicore     w=8   n=400     default    plain median=0.591s setup=0.44s ok
+==== unbalanced_mirai_map_nodisp_w32_n256_sNA_default_plain [ok] 2026-12-18 15:50:09
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+unbalanced mirai_map_nodisp     w=32  n=256     default    plain median=7.256s setup=67.32s ok
+==== heavy_future_multisession_w8_n128_sNA_default_plain [ok] 2026-12-18 15:51:45
+heavy      future_multisession  w=8   n=128     default    plain median=15.331s setup=78.42s ok
+==== unbalanced_future_multicore_w16_n256_sNA_default_plain [ok] 2026-12-18 15:54:18
+unbalanced future_multicore     w=16  n=256     default    plain median=32.993s setup=0.61s ok
+==== data_psock_mirai_w8_n16_s1000_default_plain [ok] 2026-12-18 15:56:05
+mirai: initial sync with daemon(s) [10 secs elapsed]
+data       psock_mirai          w=8   n=16      default    plain median=4.321s setup=21.34s ok
+==== tiny_psock_mirai_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 15:56:55
+mirai: initial sync with daemon(s) [10 secs elapsed]
+tiny       psock_mirai          w=8   n=100000  default    plain median=0.019s setup=16.35s ok
+==== result_future_multisession_w8_n100_s1_default_plain [ok] 2026-12-18 15:57:18
+result     future_multisession  w=8   n=100     default    plain median=0.176s setup=11.95s ok
+==== data_furrr_multisession_w8_n16_s100_default_mori [ok] 2026-12-18 15:57:39
+data       furrr_multisession   w=8   n=16      default    mori  median=0.095s setup=23.70s ok
+==== unbalanced_furrr_multisession_w8_n256_sNA_default_plain [ok] 2026-12-18 15:58:10
+unbalanced furrr_multisession   w=8   n=256     default    plain median=51.504s setup=84.65s ok
+==== tiny_psock_mirai_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 16:02:17
+mirai: initial sync with daemon(s) [10 secs elapsed]
+tiny       psock_mirai          w=8   n=100000  per_worker plain median=0.013s setup=16.25s ok
+==== heavy_mirai_map_nodisp_w8_n128_sNA_default_plain [ok] 2026-12-18 16:02:41
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+heavy      mirai_map_nodisp     w=8   n=128     default    plain median=16.121s setup=32.04s ok
+==== data_future_multicore_w8_n16_s1000_default_plain [ok] 2026-12-18 16:04:09
+data       future_multicore     w=8   n=16      default    plain median=0.139s setup=0.48s ok
+==== data_psock_mirai_w8_n16_s1000_default_mori [ok] 2026-12-18 16:04:22
+data       psock_mirai          w=8   n=16      default    mori  median=0.042s setup=16.97s ok
+==== data_mizu_map_w8_n16_s100_default_mori [ok] 2026-12-18 16:04:52
+data       mizu_map             w=8   n=16      default    mori  median=0.009s setup=10.84s ok
+==== heavy_mizu_map_w8_n128_sNA_default_plain [ok] 2026-12-18 16:05:31
+heavy      mizu_map             w=8   n=128     default    plain median=15.220s setup=11.29s ok
+==== tiny_future_multicore_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 16:07:01
+tiny       future_multicore     w=8   n=100000  default    plain median=0.263s setup=0.52s ok
+==== heavy_future_multisession_w16_n128_sNA_default_plain [ok] 2026-12-18 16:07:10
+heavy      future_multisession  w=16  n=128     default    plain median=7.760s setup=104.89s ok
+==== data_future_multisession_w8_n16_s100_default_plain [ok] 2026-12-18 16:09:27
+data       future_multisession  w=8   n=16      default    plain median=0.773s setup=12.05s ok
+==== unbalanced_future_multisession_w2_n256_sNA_default_plain [ok] 2026-12-18 16:09:50
+unbalanced future_multisession  w=2   n=256     default    plain median=105.602s setup=1.54s ok
+==== tiny_mizu_map_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 16:15:21
+tiny       mizu_map             w=8   n=100000  default    plain median=0.033s setup=6.07s ok
+==== data_psock_mirai_w8_n16_s100_default_plain [ok] 2026-12-18 16:15:35
+data       psock_mirai          w=8   n=16      default    plain median=0.369s setup=11.65s ok
+==== unbalanced_future_mirai_w1_n256_sNA_default_plain [ok] 2026-12-18 16:15:56
+unbalanced future_mirai         w=1   n=256     default    plain median=130.139s setup=1.11s ok
+==== heavy_mizu_map_w1_n128_sNA_default_plain [ok] 2026-12-18 16:22:37
+heavy      mizu_map             w=1   n=128     default    plain median=121.002s setup=0.43s ok
+==== heavy_furrr_multisession_w16_n128_sNA_default_plain [ok] 2026-12-18 16:28:48
+heavy      furrr_multisession   w=16  n=128     default    plain median=7.759s setup=178.10s ok
+==== data_mirai_map_w8_n16_s100_default_mori [ok] 2026-12-18 16:32:18
+data       mirai_map            w=8   n=16      default    mori  median=0.008s setup=6.14s ok
+==== sleep_mizu_map_w8_n400_sNA_default_plain [ok] 2026-12-18 16:32:32
+sleep      mizu_map             w=8   n=400     default    plain median=0.508s setup=15.82s ok
+==== unbalanced_psock_mirai_w4_n256_sNA_default_plain [ok] 2026-12-18 16:32:58
+unbalanced psock_mirai          w=4   n=256     default    plain median=78.981s setup=5.81s ok
+==== heavy_future_multisession_w4_n128_sNA_default_plain [ok] 2026-12-18 16:37:08
+heavy      future_multisession  w=4   n=128     default    plain median=30.553s setup=23.08s ok
+==== tiny_mizu_map_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 16:39:11
+tiny       mizu_map             w=8   n=100000  per_worker plain median=0.030s setup=5.78s ok
+==== tiny_purrr_in_parallel_w8_n1000_sNA_default_plain [ok] 2026-12-18 16:39:25
+tiny       purrr_in_parallel    w=8   n=1000    default    plain median=0.133s setup=17.48s ok
+==== tiny_mirai_map_nodisp_w8_n1000_sNA_default_plain [ok] 2026-12-18 16:39:50
+tiny       mirai_map_nodisp     w=8   n=1000    default    plain median=0.080s setup=5.98s ok
+==== unbalanced_future_multicore_w8_n256_sNA_default_plain [ok] 2026-12-18 16:40:10
+unbalanced future_multicore     w=8   n=256     default    plain median=52.217s setup=0.77s ok
+==== unbalanced_purrr_in_parallel_w32_n256_sNA_default_plain [ok] 2026-12-18 16:43:05
+unbalanced purrr_in_parallel    w=32  n=256     default    plain median=7.224s setup=93.57s ok
+==== unbalanced_furrr_multisession_w32_n256_sNA_default_plain [incomplete] 2026-12-18 16:45:07
+unbalanced furrr_multisession   w=32  n=256     default    plain median=NAs setup=NAs FAILED
+  error: Cluster setup failed (connectTimeout=125.0 seconds). 1 worker of 32 failed to connect. 
+==== tiny_furrr_multisession_w8_n10000_sNA_default_plain [ok] 2026-12-18 16:47:39
+tiny       furrr_multisession   w=8   n=10000   default    plain median=0.085s setup=23.28s ok
+==== data_future_multisession_w8_n16_s1000_default_mori [ok] 2026-12-18 16:48:10
+data       future_multisession  w=8   n=16      default    mori  median=0.132s setup=16.94s ok
+==== tiny_mclapply_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 16:48:45
+tiny       mclapply             w=8   n=100000  per_worker plain median=0.024s setup=0.01s ok
+==== heavy_mirai_map_nodisp_w32_n128_sNA_default_plain [ok] 2026-12-18 16:48:52
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+mirai: initial sync with daemon(s) [40 secs elapsed]
+mirai: initial sync with daemon(s) [50 secs elapsed]
+heavy      mirai_map_nodisp     w=32  n=128     default    plain median=4.454s setup=113.35s ok
+==== heavy_future_mirai_w2_n128_sNA_default_plain [ok] 2026-12-18 16:51:07
+heavy      future_mirai         w=2   n=128     default    plain median=60.980s setup=1.30s ok
+==== unbalanced_future_mirai_w32_n256_sNA_default_plain [ok] 2026-12-18 16:54:20
+unbalanced future_mirai         w=32  n=256     default    plain median=20.510s setup=171.28s ok
+==== tiny_mirai_map_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 16:58:20
+tiny       mirai_map            w=8   n=1000    per_worker plain median=0.003s setup=41.76s ok
+==== data_future_mirai_w8_n16_s1000_default_plain [ok] 2026-12-18 16:59:14
+data       future_mirai         w=8   n=16      default    plain median=8.086s setup=22.05s ok
+==== tiny_future_multicore_w8_n1000_sNA_default_plain [ok] 2026-12-18 17:00:19
+tiny       future_multicore     w=8   n=1000    default    plain median=0.070s setup=0.46s ok
+==== unbalanced_mirai_map_nodisp_w2_n256_sNA_default_plain [ok] 2026-12-18 17:00:27
+unbalanced mirai_map_nodisp     w=2   n=256     default    plain median=102.406s setup=0.70s ok
+==== heavy_psock_mirai_w4_n128_sNA_default_plain [ok] 2026-12-18 17:05:40
+heavy      psock_mirai          w=4   n=128     default    plain median=30.489s setup=6.09s ok
+==== result_mizu_map_w8_n100_s1_default_plain [ok] 2026-12-18 17:07:26
+result     mizu_map             w=8   n=100     default    plain median=0.019s setup=5.55s ok
+==== tiny_future_multicore_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 17:07:40
+tiny       future_multicore     w=8   n=1000    per_worker plain median=0.077s setup=0.49s ok
+==== result_furrr_multisession_w8_n100_s1_default_plain [ok] 2026-12-18 17:07:53
+result     furrr_multisession   w=8   n=100     default    plain median=0.186s setup=18.35s ok
+==== heavy_future_multisession_w32_n128_sNA_default_plain [ok] 2026-12-18 17:08:20
+heavy      future_multisession  w=32  n=128     default    plain median=4.504s setup=211.85s ok
+==== tiny_future_multicore_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 17:12:14
+tiny       future_multicore     w=8   n=10000   per_worker plain median=0.074s setup=0.47s ok
+==== unbalanced_future_multisession_w1_n256_sNA_default_plain [ok] 2026-12-18 17:12:42
+unbalanced future_multisession  w=1   n=256     default    plain median=130.422s setup=0.32s ok
+==== heavy_psock_mirai_w32_n128_sNA_default_plain [ok] 2026-12-18 17:19:21
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+mirai: initial sync with daemon(s) [40 secs elapsed]
+mirai: initial sync with daemon(s) [50 secs elapsed]
+heavy      psock_mirai          w=32  n=128     default    plain median=4.412s setup=78.08s ok
+==== unbalanced_mclapply_w16_n256_sNA_default_plain [ok] 2026-12-18 17:21:01
+unbalanced mclapply             w=16  n=256     default    plain median=10.598s setup=0.05s ok
+==== heavy_psock_mirai_w8_n128_sNA_default_plain [ok] 2026-12-18 17:21:40
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+heavy      psock_mirai          w=8   n=128     default    plain median=15.255s setup=47.00s ok
+==== tiny_future_mirai_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 17:23:20
+tiny       future_mirai         w=8   n=1000    per_worker plain median=0.049s setup=47.91s ok
+==== data_future_multisession_w8_n16_s100_default_mori [ok] 2026-12-18 17:24:16
+data       future_multisession  w=8   n=16      default    mori  median=0.092s setup=22.34s ok
+==== unbalanced_mirai_map_w1_n256_sNA_default_plain [ok] 2026-12-18 17:24:46
+unbalanced mirai_map            w=1   n=256     default    plain median=129.644s setup=0.67s ok
+==== tiny_mirai_map_w8_n1000_sNA_default_plain [ok] 2026-12-18 17:31:23
+tiny       mirai_map            w=8   n=1000    default    plain median=0.072s setup=5.89s ok
+==== tiny_mclapply_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 17:31:36
+tiny       mclapply             w=8   n=1000    per_worker plain median=0.008s setup=0.01s ok
+==== heavy_mirai_map_w32_n128_sNA_default_plain [ok] 2026-12-18 17:31:43
+heavy      mirai_map            w=32  n=128     default    plain median=4.465s setup=134.06s ok
+==== sleep_mclapply_w8_n400_sNA_default_plain [ok] 2026-12-18 17:34:19
+sleep      mclapply             w=8   n=400     default    plain median=0.514s setup=0.03s ok
+==== unbalanced_furrr_multisession_w4_n256_sNA_default_plain [ok] 2026-12-18 17:34:29
+unbalanced furrr_multisession   w=4   n=256     default    plain median=78.498s setup=7.60s ok
+==== heavy_furrr_multisession_w1_n128_sNA_default_plain [ok] 2026-12-18 17:38:45
+heavy      furrr_multisession   w=1   n=128     default    plain median=121.582s setup=0.72s ok
+==== unbalanced_mirai_map_nodisp_w16_n256_sNA_default_plain [ok] 2026-12-18 17:44:58
+mirai: initial sync with daemon(s) [10 secs elapsed]
+unbalanced mirai_map_nodisp     w=16  n=256     default    plain median=10.581s setup=26.33s ok
+==== tiny_psock_mirai_w8_n1000_sNA_default_plain [ok] 2026-12-18 17:46:04
+mirai: initial sync with daemon(s) [10 secs elapsed]
+tiny       psock_mirai          w=8   n=1000    default    plain median=0.002s setup=31.64s ok
+==== tiny_purrr_in_parallel_w8_n10000_sNA_default_plain [ok] 2026-12-18 17:46:43
+tiny       purrr_in_parallel    w=8   n=10000   default    plain median=1.261s setup=11.28s ok
+==== heavy_future_callr_w8_n128_sNA_default_plain [ok] 2026-12-18 17:47:07
+heavy      future_callr         w=8   n=128     default    plain median=16.014s setup=2.13s ok
+==== sleep_future_mirai_w8_n400_sNA_default_plain [ok] 2026-12-18 17:48:11
+sleep      future_mirai         w=8   n=400     default    plain median=0.548s setup=47.92s ok
+==== tiny_furrr_multisession_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 17:49:15
+tiny       furrr_multisession   w=8   n=10000   per_worker plain median=0.086s setup=64.45s ok
+==== heavy_purrr_in_parallel_w16_n128_sNA_default_plain [ok] 2026-12-18 17:50:27
+heavy      purrr_in_parallel    w=16  n=128     default    plain median=7.636s setup=6.27s ok
+==== result_mirai_map_w8_n100_s1_default_plain [ok] 2026-12-18 17:51:10
+result     mirai_map            w=8   n=100     default    plain median=0.074s setup=21.00s ok
+==== data_future_multicore_w8_n16_s100_default_plain [ok] 2026-12-18 17:51:39
+data       future_multicore     w=8   n=16      default    plain median=0.080s setup=0.54s ok
+==== unbalanced_future_mirai_w2_n256_sNA_default_plain [ok] 2026-12-18 17:51:47
+unbalanced future_mirai         w=2   n=256     default    plain median=110.467s setup=1.34s ok
+==== unbalanced_psock_w32_n256_sNA_default_plain [ok] 2026-12-18 17:57:27
+unbalanced psock                w=32  n=256     default    plain median=20.349s setup=67.20s ok
+==== heavy_purrr_in_parallel_w4_n128_sNA_default_plain [ok] 2026-12-18 17:59:58
+heavy      purrr_in_parallel    w=4   n=128     default    plain median=30.471s setup=6.50s ok
+==== tiny_furrr_multisession_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 18:02:00
+tiny       furrr_multisession   w=8   n=100000  default    plain median=0.105s setup=53.59s ok
+==== sleep_purrr_in_parallel_w8_n400_sNA_default_plain [ok] 2026-12-18 18:03:01
+sleep      purrr_in_parallel    w=8   n=400     default    plain median=0.565s setup=6.23s ok
+==== unbalanced_future_mirai_w4_n256_sNA_default_plain [ok] 2026-12-18 18:03:23
+unbalanced future_mirai         w=4   n=256     default    plain median=78.906s setup=11.95s ok
+==== tiny_future_multisession_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 18:07:40
+tiny       future_multisession  w=8   n=10000   per_worker plain median=0.087s setup=52.86s ok
+==== data_mizu_map_w8_n16_s1000_default_mori [ok] 2026-12-18 18:08:40
+data       mizu_map             w=8   n=16      default    mori  median=0.299s setup=5.63s ok
+==== heavy_mclapply_w16_n128_sNA_default_plain [ok] 2026-12-18 18:09:03
+heavy      mclapply             w=16  n=128     default    plain median=7.701s setup=0.04s ok
+==== heavy_future_mirai_w16_n128_sNA_default_plain [ok] 2026-12-18 18:09:34
+heavy      future_mirai         w=16  n=128     default    plain median=7.932s setup=27.71s ok
+==== heavy_furrr_multisession_w8_n128_sNA_default_plain [ok] 2026-12-18 18:11:15
+heavy      furrr_multisession   w=8   n=128     default    plain median=15.298s setup=59.58s ok
+==== tiny_future_mirai_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 18:13:08
+tiny       future_mirai         w=8   n=100000  per_worker plain median=0.056s setup=27.45s ok
+==== tiny_psock_mirai_w8_n10000_sNA_default_plain [ok] 2026-12-18 18:14:20
+tiny       psock_mirai          w=8   n=10000   default    plain median=0.003s setup=5.97s ok
+==== heavy_mclapply_w4_n128_sNA_default_plain [ok] 2026-12-18 18:14:33
+heavy      mclapply             w=4   n=128     default    plain median=30.489s setup=0.04s ok
+==== heavy_future_multisession_w2_n128_sNA_default_plain [ok] 2026-12-18 18:16:12
+heavy      future_multisession  w=2   n=128     default    plain median=61.029s setup=1.49s ok
+==== heavy_purrr_in_parallel_w2_n128_sNA_default_plain [ok] 2026-12-18 18:19:25
+heavy      purrr_in_parallel    w=2   n=128     default    plain median=60.926s setup=1.01s ok
+==== tiny_mirai_map_w8_n10000_sNA_per_worker_plain [ok] 2026-12-18 18:22:37
+tiny       mirai_map            w=8   n=10000   per_worker plain median=0.004s setup=21.19s ok
+==== tiny_psock_mirai_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 18:23:05
+tiny       psock_mirai          w=8   n=1000    per_worker plain median=0.002s setup=21.35s ok
+==== tiny_psock_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 18:23:34
+tiny       psock                w=8   n=1000    per_worker plain median=0.001s setup=21.03s ok
+==== unbalanced_mclapply_w32_n256_sNA_default_plain [ok] 2026-12-18 18:24:13
+unbalanced mclapply             w=32  n=256     default    plain median=7.205s setup=0.06s ok
+==== tiny_mirai_map_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 18:24:42
+tiny       mirai_map            w=8   n=100000  default    plain median=11.711s setup=5.69s ok
+==== unbalanced_purrr_in_parallel_w16_n256_sNA_default_plain [ok] 2026-12-18 18:25:56
+unbalanced purrr_in_parallel    w=16  n=256     default    plain median=10.549s setup=1.04s ok
+==== heavy_psock_mirai_w2_n128_sNA_default_plain [ok] 2026-12-18 18:26:35
+heavy      psock_mirai          w=2   n=128     default    plain median=60.947s setup=6.08s ok
+==== tiny_future_multisession_w8_n1000_sNA_default_plain [ok] 2026-12-18 18:29:52
+tiny       future_multisession  w=8   n=1000    default    plain median=0.082s setup=32.91s ok
+==== data_purrr_in_parallel_w8_n16_s100_default_plain [ok] 2026-12-18 18:30:33
+data       purrr_in_parallel    w=8   n=16      default    plain median=1.025s setup=11.47s ok
+==== result_mirai_map_nodisp_w8_n100_s1_default_plain [ok] 2026-12-18 18:30:56
+mirai: initial sync with daemon(s) [10 secs elapsed]
+result     mirai_map_nodisp     w=8   n=100     default    plain median=0.079s setup=26.25s ok
+==== heavy_future_callr_w1_n128_sNA_default_plain [ok] 2026-12-18 18:31:30
+heavy      future_callr         w=1   n=128     default    plain median=121.410s setup=1.20s ok
+==== sleep_psock_w8_n400_sNA_default_plain [ok] 2026-12-18 18:37:46
+sleep      psock                w=8   n=400     default    plain median=0.506s setup=11.01s ok
+==== unbalanced_mirai_map_w32_n256_sNA_default_plain [ok] 2026-12-18 18:38:27
+unbalanced mirai_map            w=32  n=256     default    plain median=7.199s setup=52.01s ok
+==== data_future_mirai_w8_n16_s100_default_mori [ok] 2026-12-18 18:39:47
+data       future_mirai         w=8   n=16      default    mori  median=0.051s setup=88.71s ok
+==== unbalanced_purrr_in_parallel_w2_n256_sNA_default_plain [ok] 2026-12-18 18:41:24
+unbalanced purrr_in_parallel    w=2   n=256     default    plain median=65.803s setup=0.89s ok
+==== result_psock_mirai_w8_n100_s1_default_plain [ok] 2026-12-18 18:44:50
+mirai: initial sync with daemon(s) [10 secs elapsed]
+result     psock_mirai          w=8   n=100     default    plain median=0.071s setup=16.32s ok
+==== unbalanced_future_multicore_w2_n256_sNA_default_plain [ok] 2026-12-18 18:45:14
+unbalanced future_multicore     w=2   n=256     default    plain median=110.562s setup=0.42s ok
+==== data_furrr_multisession_w8_n16_s100_default_plain [ok] 2026-12-18 18:50:54
+data       furrr_multisession   w=8   n=16      default    plain median=0.878s setup=23.03s ok
+==== sleep_psock_mirai_w8_n400_sNA_default_plain [ok] 2026-12-18 18:51:28
+sleep      psock_mirai          w=8   n=400     default    plain median=0.507s setup=16.31s ok
+==== heavy_furrr_multisession_w32_n128_sNA_default_plain [ok] 2026-12-18 18:51:54
+heavy      furrr_multisession   w=32  n=128     default    plain median=4.498s setup=223.73s ok
+==== heavy_mirai_map_nodisp_w1_n128_sNA_default_plain [ok] 2026-12-18 18:56:00
+heavy      mirai_map_nodisp     w=1   n=128     default    plain median=121.393s setup=0.67s ok
+==== unbalanced_mizu_map_w32_n256_sNA_default_plain [incomplete] 2026-12-18 19:02:18
+unbalanced mizu_map             w=32  n=256     default    plain median=NAs setup=NAs FAILED
+  error: mizu: workers failed to attach within 30 seconds 
+Error in mizu:::worker_main("e3af0_91c466c8", 0L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 4L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 9L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 25L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 29L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 14L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 12L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 26L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 10L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 17L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 22L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 18L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 13L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 23L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 31L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 28L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 20L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 16L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 27L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 24L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 30L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 11L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 2L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 19L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 15L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("e3af0_91c466c8", 21L) : 
+  mizu: cannot open pool region '/mizu_e3af0_91c466c8'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+==== data_furrr_multisession_w8_n16_s1000_default_plain [ok] 2026-12-18 19:03:17
+data       furrr_multisession   w=8   n=16      default    plain median=7.168s setup=53.88s ok
+==== heavy_future_multisession_w1_n128_sNA_default_plain [ok] 2026-12-18 19:04:52
+heavy      future_multisession  w=1   n=128     default    plain median=121.729s setup=0.39s ok
+==== tiny_future_multisession_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 19:11:06
+tiny       future_multisession  w=8   n=100000  per_worker plain median=0.096s setup=48.26s ok
+==== heavy_psock_mirai_w16_n128_sNA_default_plain [ok] 2026-12-18 19:12:02
+mirai: initial sync with daemon(s) [10 secs elapsed]
+heavy      psock_mirai          w=16  n=128     default    plain median=7.739s setup=31.64s ok
+==== unbalanced_mizu_map_w2_n256_sNA_default_plain [ok] 2026-12-18 19:13:05
+unbalanced mizu_map             w=2   n=256     default    plain median=66.191s setup=0.42s ok
+==== data_mirai_map_nodisp_w8_n16_s100_default_mori [ok] 2026-12-18 19:16:32
+data       mirai_map_nodisp     w=8   n=16      default    mori  median=0.006s setup=5.73s ok
+==== unbalanced_future_multisession_w32_n256_sNA_default_plain [ok] 2026-12-18 19:16:51
+unbalanced future_multisession  w=32  n=256     default    plain median=20.483s setup=130.67s ok
+==== unbalanced_mirai_map_w4_n256_sNA_default_plain [ok] 2026-12-18 19:20:10
+unbalanced mirai_map            w=4   n=256     default    plain median=34.076s setup=10.87s ok
+==== data_mclapply_w8_n16_s100_default_plain [ok] 2026-12-18 19:22:10
+data       mclapply             w=8   n=16      default    plain median=0.014s setup=0.03s ok
+==== data_purrr_in_parallel_w8_n16_s100_default_mori [ok] 2026-12-18 19:22:18
+data       purrr_in_parallel    w=8   n=16      default    mori  median=0.009s setup=62.84s ok
+==== tiny_mizu_map_w8_n1000_sNA_default_plain [ok] 2026-12-18 19:23:29
+tiny       mizu_map             w=8   n=1000    default    plain median=0.001s setup=25.95s ok
+==== result_psock_w8_n100_s1_default_plain [ok] 2026-12-18 19:24:02
+result     psock                w=8   n=100     default    plain median=0.157s setup=26.30s ok
+==== data_psock_w8_n16_s100_default_mori [ok] 2026-12-18 19:24:47
+data       psock                w=8   n=16      default    mori  median=0.005s setup=10.49s ok
+==== tiny_future_multicore_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 19:25:20
+tiny       future_multicore     w=8   n=100000  per_worker plain median=0.085s setup=0.49s ok
+==== heavy_mirai_map_w4_n128_sNA_default_plain [ok] 2026-12-18 19:25:34
+heavy      mirai_map            w=4   n=128     default    plain median=30.399s setup=0.61s ok
+==== unbalanced_mclapply_w2_n256_sNA_default_plain [ok] 2026-12-18 19:27:14
+unbalanced mclapply             w=2   n=256     default    plain median=66.372s setup=0.02s ok
+==== heavy_mclapply_w8_n128_sNA_default_plain [ok] 2026-12-18 19:30:40
+heavy      mclapply             w=8   n=128     default    plain median=15.261s setup=0.04s ok
+==== unbalanced_psock_w8_n256_sNA_default_plain [ok] 2026-12-18 19:31:34
+unbalanced psock                w=8   n=256     default    plain median=50.688s setup=25.93s ok
+==== heavy_mirai_map_w2_n128_sNA_default_plain [ok] 2026-12-18 19:35:00
+heavy      mirai_map            w=2   n=128     default    plain median=60.894s setup=0.60s ok
+==== unbalanced_purrr_in_parallel_w1_n256_sNA_default_plain [ok] 2026-12-18 19:38:12
+unbalanced purrr_in_parallel    w=1   n=256     default    plain median=130.453s setup=1.03s ok
+==== heavy_psock_w16_n128_sNA_default_plain [ok] 2026-12-18 19:44:52
+heavy      psock                w=16  n=128     default    plain median=7.734s setup=26.54s ok
+==== tiny_mirai_map_nodisp_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 19:46:10
+mirai: initial sync with daemon(s) [10 secs elapsed]
+tiny       mirai_map_nodisp     w=8   n=100000  per_worker plain median=0.017s setup=21.35s ok
+==== tiny_mirai_map_nodisp_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 19:46:44
+tiny       mirai_map_nodisp     w=8   n=1000    per_worker plain median=0.002s setup=1.09s ok
+==== unbalanced_psock_mirai_w1_n256_sNA_default_plain [ok] 2026-12-18 19:46:53
+unbalanced psock_mirai          w=1   n=256     default    plain median=130.364s setup=0.67s ok
+==== heavy_mirai_map_nodisp_w16_n128_sNA_default_plain [ok] 2026-12-18 19:53:32
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+mirai: initial sync with daemon(s) [30 secs elapsed]
+heavy      mirai_map_nodisp     w=16  n=128     default    plain median=8.610s setup=51.84s ok
+==== tiny_future_multisession_w8_n1000_sNA_per_worker_plain [ok] 2026-12-18 19:54:57
+tiny       future_multisession  w=8   n=1000    per_worker plain median=0.086s setup=53.27s ok
+==== data_mizu_map_w8_n16_s1000_default_plain [ok] 2026-12-18 19:56:03
+data       mizu_map             w=8   n=16      default    plain median=0.814s setup=10.85s ok
+==== unbalanced_future_multisession_w4_n256_sNA_default_plain [ok] 2026-12-18 19:56:29
+unbalanced future_multisession  w=4   n=256     default    plain median=77.849s setup=12.28s ok
+==== unbalanced_psock_w2_n256_sNA_default_plain [ok] 2026-12-18 20:00:42
+unbalanced psock                w=2   n=256     default    plain median=110.171s setup=0.40s ok
+==== tiny_future_mirai_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:06:19
+tiny       future_mirai         w=8   n=100000  default    plain median=0.171s setup=11.79s ok
+==== tiny_future_mirai_w8_n1000_sNA_default_plain [ok] 2026-12-18 20:06:40
+tiny       future_mirai         w=8   n=1000    default    plain median=0.034s setup=78.59s ok
+==== unbalanced_psock_w4_n256_sNA_default_plain [ok] 2026-12-18 20:08:06
+unbalanced psock                w=4   n=256     default    plain median=78.480s setup=5.80s ok
+==== tiny_purrr_in_parallel_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:12:14
+tiny       purrr_in_parallel    w=8   n=100000  default    plain median=11.601s setup=21.75s ok
+==== tiny_psock_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:13:44
+tiny       psock                w=8   n=100000  default    plain median=0.058s setup=15.97s ok
+==== heavy_mirai_map_nodisp_w2_n128_sNA_default_plain [ok] 2026-12-18 20:14:33
+heavy      mirai_map_nodisp     w=2   n=128     default    plain median=70.239s setup=0.69s ok
+==== unbalanced_mirai_map_w16_n256_sNA_default_plain [ok] 2026-12-18 20:18:10
+unbalanced mirai_map            w=16  n=256     default    plain median=10.517s setup=16.45s ok
+==== tiny_furrr_multisession_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:19:05
+tiny       furrr_multisession   w=8   n=100000  per_worker plain median=0.099s setup=79.33s ok
+==== unbalanced_mclapply_w8_n256_sNA_default_plain [ok] 2026-12-18 20:20:33
+unbalanced mclapply             w=8   n=256     default    plain median=18.282s setup=0.04s ok
+==== tiny_psock_w8_n1000_sNA_default_plain [ok] 2026-12-18 20:21:35
+tiny       psock                w=8   n=1000    default    plain median=0.001s setup=26.03s ok
+==== unbalanced_furrr_multisession_w16_n256_sNA_default_plain [ok] 2026-12-18 20:22:23
+unbalanced furrr_multisession   w=16  n=256     default    plain median=32.947s setup=223.07s ok
+==== tiny_sequential_w1_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:27:50
+tiny       sequential           w=1   n=100000  default    plain median=0.041s setup=0.00s ok
+==== tiny_mclapply_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:27:57
+tiny       mclapply             w=8   n=100000  default    plain median=0.109s setup=0.03s ok
+==== tiny_psock_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:28:05
+tiny       psock                w=8   n=100000  per_worker plain median=0.059s setup=21.50s ok
+==== tiny_purrr_in_parallel_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:28:34
+tiny       purrr_in_parallel    w=8   n=100000  per_worker plain median=0.014s setup=6.46s ok
+==== tiny_mirai_map_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:28:49
+tiny       mirai_map            w=8   n=100000  per_worker plain median=0.016s setup=21.51s ok
+==== tiny_future_multisession_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:29:18
+tiny       future_multisession  w=8   n=100000  default    plain median=0.195s setup=49.65s ok
+==== tiny_mirai_map_nodisp_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:30:16
+mirai: initial sync with daemon(s) [10 secs elapsed]
+mirai: initial sync with daemon(s) [20 secs elapsed]
+tiny       mirai_map_nodisp     w=8   n=100000  default    plain median=8.468s setup=36.78s ok
+==== tiny_psock_mirai_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:31:45
+mirai: initial sync with daemon(s) [10 secs elapsed]
+tiny       psock_mirai          w=8   n=100000  default    plain median=0.015s setup=26.54s ok
+==== tiny_psock_mirai_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:32:19
+tiny       psock_mirai          w=8   n=100000  per_worker plain median=0.013s setup=16.55s ok
+==== tiny_future_multicore_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:32:43
+tiny       future_multicore     w=8   n=100000  default    plain median=0.262s setup=5.63s ok
+==== tiny_mizu_map_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:32:57
+tiny       mizu_map             w=8   n=100000  default    plain median=0.031s setup=16.48s ok
+==== tiny_mizu_map_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:33:22
+tiny       mizu_map             w=8   n=100000  per_worker plain median=0.029s setup=0.44s ok
+==== unbalanced_furrr_multisession_w32_n256_sNA_default_plain [ok] 2026-12-18 20:33:30
+unbalanced furrr_multisession   w=32  n=256     default    plain median=20.695s setup=249.16s ok
+==== tiny_mclapply_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:38:49
+tiny       mclapply             w=8   n=100000  per_worker plain median=0.025s setup=0.01s ok
+==== tiny_furrr_multisession_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:38:56
+tiny       furrr_multisession   w=8   n=100000  default    plain median=0.105s setup=74.47s ok
+==== tiny_future_mirai_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:40:19
+tiny       future_mirai         w=8   n=100000  per_worker plain median=0.055s setup=22.57s ok
+==== tiny_mirai_map_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:40:49
+tiny       mirai_map            w=8   n=100000  default    plain median=8.278s setup=46.57s ok
+==== unbalanced_mizu_map_w32_n256_sNA_default_plain [incomplete] 2026-12-18 20:42:28
+unbalanced mizu_map             w=32  n=256     default    plain median=NAs setup=NAs FAILED
+  error: mizu: workers failed to attach within 30 seconds 
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 22L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 20L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 21L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Execution halted
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 23L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 28L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 12L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 26L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+Error in mizu:::worker_main("3f9392_2d9d9e2d", 30L) : 
+  mizu: cannot open pool region '/mizu_3f9392_2d9d9e2d'
+Calls: eval -> eval -> <Anonymous>
+Execution halted
+==== tiny_future_multisession_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:43:37
+tiny       future_multisession  w=8   n=100000  per_worker plain median=0.097s setup=84.44s ok
+==== tiny_future_multicore_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:45:09
+tiny       future_multicore     w=8   n=100000  per_worker plain median=0.087s setup=0.46s ok
+==== tiny_mirai_map_nodisp_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:45:17
+tiny       mirai_map_nodisp     w=8   n=100000  per_worker plain median=0.017s setup=21.27s ok
+==== tiny_future_mirai_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:45:46
+tiny       future_mirai         w=8   n=100000  default    plain median=0.171s setup=37.79s ok
+==== tiny_purrr_in_parallel_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:46:38
+tiny       purrr_in_parallel    w=8   n=100000  default    plain median=8.129s setup=11.09s ok
+==== tiny_psock_w8_n1e+05_sNA_default_plain [incomplete] 2026-12-18 20:47:40
+tiny       psock                w=8   n=100000  default    plain median=0.058s setup=31.45s ok
+==== tiny_furrr_multisession_w8_n1e+05_sNA_per_worker_plain [incomplete] 2026-12-18 20:48:29
+tiny       furrr_multisession   w=8   n=100000  per_worker plain median=0.098s setup=59.16s ok
+==== unbalanced_mizu_map_w32_n256_sNA_default_plain [ok] 2026-12-20 07:21:54
+unbalanced mizu_map             w=32  n=256     default    plain median=8.096s setup=36.70s ok

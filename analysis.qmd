@@ -1,0 +1,230 @@
+---
+title: "R parallel backends: benchmark results"
+format:
+  html:
+    toc: true
+    embed-resources: true
+    code-fold: true
+execute:
+  warning: false
+  message: false
+params:
+  results_dir: ""
+---
+
+```{r}
+#| label: setup
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+
+results_dir <- params$results_dir
+if (!nzchar(results_dir)) {
+  # Default: the most recently modified run under results/.
+  dirs <- list.dirs("results", recursive = FALSE)
+  dirs <- dirs[file.exists(file.path(dirs, "raw.csv"))]
+  results_dir <- dirs[which.max(file.mtime(file.path(dirs, "raw.csv")))]
+}
+
+raw <- read.csv(file.path(results_dir, "raw.csv"), stringsAsFactors = FALSE)
+raw$ok <- as.logical(raw$ok)
+# Runs resumed after an interruption can record a configuration twice: keep
+# the latest row per configuration and repetition.
+if ("config_id" %in% names(raw)) {
+  raw <- raw[!duplicated(raw[c("config_id", "rep")], fromLast = TRUE), ]
+}
+
+family_of <- distinct(raw, backend, family)
+backend_levels <- c(
+  "sequential", "mclapply", "psock", "psock_mirai",
+  "future_multisession", "future_multicore", "future_mirai", "future_callr",
+  "furrr_multisession", "mirai_map", "mirai_map_nodisp",
+  "purrr_in_parallel", "mizu_map"
+)
+raw$backend <- factor(raw$backend, levels = intersect(backend_levels, unique(raw$backend)))
+
+theme_set(theme_minimal(base_size = 11))
+
+# Print a plot or table only when there is data for it (subset runs).
+show_if <- function(d, f) {
+  if (nrow(d) == 0) cat("No data for this section in these results.\n") else print(f(d))
+}
+```
+
+Results from **`r results_dir`**.
+
+## Environment
+
+```{r}
+#| label: env
+env_file <- file.path(results_dir, "environment.txt")
+if (file.exists(env_file)) cat(head(readLines(env_file), 20), sep = "\n")
+```
+
+## Completeness
+
+```{r}
+#| label: completeness
+comp_file <- file.path(results_dir, "completeness.txt")
+if (file.exists(comp_file)) cat(readLines(comp_file), sep = "\n")
+runs_file <- file.path(results_dir, "runs.csv")
+if (file.exists(runs_file)) {
+  runs <- read.csv(runs_file)
+  cat(sprintf("\nLoad average at the start of configurations: median %.1f, max %.1f\n",
+              median(runs$loadavg_1m_start, na.rm = TRUE),
+              max(runs$loadavg_1m_start, na.rm = TRUE)))
+}
+```
+
+## Failures
+
+```{r}
+#| label: failures
+fails <- raw |>
+  filter(!ok | !is.na(error) & nzchar(error)) |>
+  distinct(workload, backend, workers, n, size, chunking, data_mode, error)
+if (nrow(fails) == 0) cat("No failed runs.\n") else knitr::kable(fails)
+```
+
+```{r}
+#| label: summarise
+ok <- filter(raw, ok)
+
+summ <- ok |>
+  group_by(workload, backend, family, workers, n, size, chunking, data_mode) |>
+  summarise(
+    median_s = median(elapsed_s),
+    q25 = quantile(elapsed_s, 0.25),
+    q75 = quantile(elapsed_s, 0.75),
+    setup_s = median(setup_s),
+    share_s = median(share_s),
+    mem_rss_mb = median(peak_rss_mb - baseline_rss_mb),
+    mem_pss_mb = median(peak_pss_mb - baseline_pss_mb),
+    reps = n(),
+    .groups = "drop"
+  )
+
+seq_ref <- summ |>
+  filter(backend == "sequential") |>
+  select(workload, n, size, seq_s = median_s)
+
+summ <- summ |>
+  left_join(seq_ref, by = c("workload", "n", "size")) |>
+  mutate(
+    speedup = seq_s / median_s,
+    efficiency = speedup / workers,
+    # PSS (Linux) counts shared pages once; fall back to RSS elsewhere.
+    mem_mb = coalesce(mem_pss_mb, mem_rss_mb)
+  )
+```
+
+## W1 — many tiny tasks: per-task overhead
+
+Wall time per task, i.e. the fixed cost each backend adds per element.
+`default` uses each API's own chunking; `per_worker` splits the input into
+one chunk per worker for every backend, isolating transport and scheduling.
+
+```{r}
+#| label: w1
+#| fig-height: 6
+summ |>
+  filter(workload == "tiny") |>
+  mutate(us_per_task = median_s / n * 1e6) |>
+  show_if(\(d) ggplot(d, aes(us_per_task, backend, fill = family)) +
+    geom_col() +
+    scale_x_log10() +
+    facet_grid(chunking ~ paste("n =", format(n, big.mark = ",", scientific = FALSE))) +
+    labs(x = "µs per task (log scale)", y = NULL, fill = NULL))
+```
+
+## W2 — sleep tasks: scheduling overhead without CPU contention
+
+```{r}
+#| label: w2
+summ |>
+  filter(workload == "sleep") |>
+  mutate(ideal_s = n * 0.01 / workers, overhead_s = median_s - ideal_s) |>
+  select(backend, workers, n, median_s, ideal_s, overhead_s) |>
+  arrange(median_s) |>
+  show_if(\(d) knitr::kable(d, digits = 3))
+```
+
+## W3 / W4 — scaling with the number of workers
+
+Speedup relative to sequential `lapply()`; the dashed line is ideal linear
+scaling. W4 has heavy-tailed task durations with the longest tasks last.
+
+```{r}
+#| label: w3-w4
+#| fig-height: 7
+summ |>
+  filter(workload %in% c("heavy", "unbalanced"), backend != "sequential") |>
+  show_if(\(d) ggplot(d, aes(workers, speedup, colour = backend)) +
+    geom_abline(slope = 1, intercept = 0, linetype = "dashed", colour = "grey60") +
+    geom_line() +
+    geom_point() +
+    facet_wrap(~workload) +
+    labs(x = "workers", y = "speedup vs sequential", colour = NULL))
+```
+
+## W5 — large shared input: plain vs. mori
+
+```{r}
+#| label: w5
+#| fig-height: 6
+w5 <- summ |> filter(workload == "data")
+
+show_if(w5, \(d) ggplot(d, aes(median_s, backend, fill = data_mode)) +
+  geom_col(position = position_dodge(preserve = "single")) +
+  facet_wrap(~ paste(size, "MB"), scales = "free_x") +
+  labs(x = "seconds", y = NULL, fill = NULL))
+
+show_if(w5, \(d) ggplot(d, aes(mem_mb, backend, fill = data_mode)) +
+  geom_col(position = position_dodge(preserve = "single")) +
+  facet_wrap(~ paste(size, "MB"), scales = "free_x") +
+  labs(x = "extra peak memory of the benchmark's R processes (MB; PSS on Linux, RSS elsewhere)",
+       y = NULL, fill = NULL))
+
+w5 |>
+  filter(data_mode == "mori") |>
+  distinct(size, share_s) |>
+  show_if(\(d) knitr::kable(d, digits = 3, caption = "Time spent in mori::share()"))
+```
+
+## W6 — large results
+
+```{r}
+#| label: w6
+summ |>
+  filter(workload == "result") |>
+  show_if(\(d) ggplot(d, aes(median_s, backend, fill = family)) +
+    geom_col() +
+    labs(x = "seconds", y = NULL, fill = NULL))
+```
+
+## Worker start-up cost
+
+Time to start the workers and complete one trivial task on each.
+
+```{r}
+#| label: setup-cost
+summ |>
+  filter(backend != "sequential") |>
+  group_by(backend, workers) |>
+  summarise(setup_s = median(setup_s), .groups = "drop") |>
+  show_if(\(d) ggplot(d, aes(setup_s, backend)) +
+    geom_point() +
+    facet_wrap(~ paste(workers, "workers")) +
+    labs(x = "seconds", y = NULL))
+```
+
+## Summary table
+
+```{r}
+#| label: table
+summ |>
+  select(workload, backend, workers, n, size, chunking, data_mode,
+         median_s, speedup, efficiency, mem_mb) |>
+  arrange(workload, n, size, chunking, data_mode, median_s) |>
+  knitr::kable(digits = 3)
+```

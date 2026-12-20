@@ -1,0 +1,8 @@
+run_id: full-sn10-20261218-115357
+checked: 2026-12-20T07:22:57
+configurations planned: 275
+configurations complete: 275
+configurations not complete: 0
+  ok: 275
+repetitions planned: 1011
+repetitions recorded ok: 1011
